@@ -36,7 +36,7 @@ The folder structure is organized by platform and topic of course:
 <a href="https://coddy.tech/certifications/lqepIN-javascript-Bi8cmJ"><img width="320" alt="coddy tech javascript fundamentals certificate" src="https://github.com/user-attachments/assets/31f39650-09bd-414b-b396-555e6d8f4e43" /></a>
 
 *   [ ] Complete [*A1 Professional Spanish Certification*](https://www.freecodecamp.org/learn/a1-professional-spanish/) from freeCodeCamp.
-*   [X] Maintain a 30-day streak on [*Coddy.tech*](https://coddy.tech/user/2125anusha) doing daily challenges.
+*   [X] Maintain a 50-day streak on [*Coddy.tech*](https://coddy.tech/user/2125anusha) doing daily challenges.
 
 ---
 Thanks for visiting my repository!
