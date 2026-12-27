@@ -1,0 +1,32 @@
+body{
+  background-color: #f4f4f4;
+}
+.color-grid{
+  display: flex;
+  justify-content: space-around;
+}
+.color-box{
+  width:100px;
+  height:100px;
+}
+.color1{
+  background-color: #330072;
+}
+.color2{
+  background-color: rgb(243, 179, 62);
+}
+.color3{
+  background-color: skyblue;
+}
+.color4{
+  background-color: hsl(175,30%,25%)
+}
+.color5{
+    background-color: #33007255;
+}
+.color6{
+  background-color: rgba(236, 95, 74,0.3);
+}
+.color7{
+  background-color: hsla(175,30%,25%,0.5);
+}
