@@ -1,0 +1,66 @@
+<html>
+<head>
+    <title>Flex Direction Mastery</title>
+    <style>
+        .box-container {
+            display: flex;
+            width: 300px;
+            border: 2px solid black;
+        }
+        .box {
+            width: 50px;
+            height: 50px;
+            background-color: #3498db;
+            margin: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+        }
+         /* Write CSS rules here */
+        .row-container{
+            flex-direction: row;
+         }
+        .row-reverse-container{
+            flex-direction: row-reverse;
+        }
+        .column-container{
+            flex-direction: column;
+        }
+        .column-reverse-container{
+            flex-direction: column-reverse;
+        }
+    </style>
+</head>
+<body>
+    <h2>Row (Default)</h2>
+    <div class="box-container row-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <h2>Row Reverse</h2>
+    <div class="box-container row-reverse-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <h2>Column</h2>
+    <div class="box-container column-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+    <h2>Column Reverse</h2>
+    <div class="box-container column-reverse-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+    </div>
+</body>
+</html>
